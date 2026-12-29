@@ -9,54 +9,13 @@ const navLinks = document.querySelector(".nav-link");
 const selectNav = document.createAttribute("select");
 const opotionsNav = document.createAttribute("option");
 const lenguaje = document.querySelector(".lenguaje");
+const yearEl = document.querySelector(".year");
 
-
-const screenWidth = window.innerWidth;
+const screenWidth = window.innerWidth;   
 
 if (screenWidth <= 768) {
-    
     h1El.textContent = "Luciano Pandolfini Desarrollador Front-End";
-
 }
 
-
-let switchColor = true;
-let idiomaFlag = true;
-
-
-function toggleDarkMode() {
-    if (switchColor === true){
-        bodyEl.style.backgroundColor = "black";
-        parrafo.forEach((parrafo) => {
-            parrafo.style.color = "white";
-        });
-        h2El.forEach((h2) => {
-            h2.style.color = "white";
-        });
-        h1El.style.color = "white";
-        h3El.forEach((h3) => {
-            h3.style.color = "white";
-        });
-        switchButton.textContent = "Modo claro";
-        switchColor = false;
-
-    } else {
-        bodyEl.style.backgroundColor = "white";
-        switchButton.textContent = "Modo oscuro";
-        parrafo.forEach((parrafo) => {
-            parrafo.style.color = "black";
-        });
-        h2El.forEach((h2) => {
-            h2.style.color = "black";
-        });
-        h1El.style.color = "black";
-        h3El.forEach((h3) => {
-            h3.style.color = "black";
-        });
-        switchColor = true;
-    }
-}
-
-switchButton.addEventListener('click', toggleDarkMode);
-
+yearEl.textContent = String(new Date().getFullYear());
 
